@@ -1,7 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
 .venv/
 venv/
-__pycache__/
-*.pyc
+env/
+
+# Environment variables and secrets
 .env
+.env.*
+!.env.example
+
+# macOS / editor files
 .DS_Store
-.ipynb_checkpoints/
+.idea/
+
+
+*.pyc
+.streamlit/secrets.toml
